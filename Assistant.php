@@ -153,6 +153,7 @@
 
     speech.pitch = 1.3; // higher = girlier
     speech.rate = 1;    // speaking speed
+    result.innerText += "\nAnora: " + text;
     window.speechSynthesis.speak(speech);
 }
 
